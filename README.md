@@ -1,5 +1,8 @@
 # Mon-portofolio
-Bienvenue sur mon Portofolio
+👋 Bonjour et bienvenue sur mon Portfolio
+
+----
+### 📊 Étudiante en Master 1 Statistique et Données du Vivant | Future Data Analyst
 
 Actuellement étudiante en Master 1 parcours Statistique et Données du Vivant à l'Université de Poitiers, je fais une formation en mathématiques et en statistiques qui me permet d'aborder les problématiques liées aux données avec rigueur et esprit analytique.
 
