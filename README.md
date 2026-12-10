@@ -73,7 +73,9 @@ Passionné(e) par l'analyse de données, la visualisation et la Business Intelli
 **Période :** Novembre 2026  
 **Type :** Projet académique
 
-**Objectif :** Exploiter des données relatives au trafic aérien afin d'en extraire des informations pertinentes à travers une démarche statistique.
+**Objectif :** L’objectif principal de ce projet de recherche est de comprendre comment la composition biochimique de 15 espèces de mousses du genre Sphagnum influence leur résistance à la décomposition et, par conséquent, leur capacité à contribuer à l’accumulation de tourbe dans les tourbières.
+
+Plus précisément, les chercheurs cherchent à identifier les composés biochimiques responsables des différences de vitesse de décomposition entre les espèces de Sphagnum.
 
 **Travaux réalisés :**
 - Exploration et compréhension du jeu de données.
