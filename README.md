@@ -87,7 +87,7 @@ Passionné(e) par l'analyse de données, la visualisation et la Business Intelli
 
 **Outils :** Python / R / SQL / Excel (à préciser selon les outils réellement utilisés).
 
-🔗 [Consulter le projet](LIEN_VERS_LE_PROJET_GITHUB)
+🔗 [Consulter le projet](https://github.com/WIMO-Milliardaire/Projet-d-analyse-de-donnees-n1)
 
 
 
