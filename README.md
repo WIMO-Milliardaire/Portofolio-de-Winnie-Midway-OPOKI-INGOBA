@@ -161,8 +161,8 @@ Université Marien Ngouabi, Brazzaville | 2013 – 2016
 
 ## 🌍 Langues
 
-- 🇫🇷 Français : langue maternelle.
-- 🇬🇧 Anglais : niveau débutant (A1).
+- Français : langue maternelle.
+- Anglais : niveau débutant (A1).
 
 ---
 
