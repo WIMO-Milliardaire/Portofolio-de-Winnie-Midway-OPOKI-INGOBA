@@ -180,7 +180,7 @@ Je suis ouverte aux échanges avec les professionnels de la Data, aux collaborat
 **🎯 Recherche de stage en Data Analysis : avril – juin 2027.**
 
 - 💼 LinkedIn : [Mon profil LinkedIn](https://www.linkedin.com/in/opoki-ingoba-winnie-midway-3a3826446)
-- 💻 GitHub : [Mon profil GitHub](LIEN_GITHUB)
+- 💻 GitHub : [Mon profil GitHub](https://github.com/WIMO-Milliardaire)
 - 📧 E-mail : midwayopoki@gmail.com
 
 ---
