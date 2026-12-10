@@ -68,6 +68,28 @@ Passionné(e) par l'analyse de données, la visualisation et la Business Intelli
 
 ## 📂 Mes projets académiques
 
+### Projet d'analyse de données n°1
+**Période :** Novembre 2026  
+**Type :** Projet académique
+
+**Objectif :** Exploiter des données relatives au trafic aérien afin d'en extraire des informations pertinentes à travers une démarche statistique.
+
+**Travaux réalisés :**
+- Exploration et compréhension du jeu de données.
+- Nettoyage et préparation des données.
+- Analyse statistique des variables.
+- Visualisation des données.
+- Construction d'un modèle statistique simple.
+- Interprétation des résultats obtenus.
+
+**Compétences mobilisées :** Analyse statistique, traitement des données, visualisation et modélisation.
+
+**Outils :** Python / R / SQL / Excel (à préciser selon les outils réellement utilisés).
+
+🔗 [Consulter le projet](LIEN_VERS_LE_PROJET_GITHUB)
+
+
+
 ### ✈️ Analyse statistique des données du trafic aérien
 
 **Période :** Mai 2026  
