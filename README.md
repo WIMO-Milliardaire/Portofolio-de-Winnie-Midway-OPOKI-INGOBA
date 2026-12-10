@@ -12,7 +12,8 @@ Passionné(e) par l'analyse de données, la visualisation et la Business Intelli
 
 À travers mes projets, je mets en pratique mes compétences techniques et analytiques pour transformer des données brutes en informations pertinentes et exploitables.
 
-- [x] Objectif : Je suis actuellement à la recherche d'un stage en Data Analysis pour la période d'avril à juin 2027, afin de mettre mes compétences au service de projets concrets et contribuer à la valorisation des données pour faciliter la prise de décision.
+🎯 **Objectif :** Je suis actuellement à la recherche d'un stage en Data Analysis pour la période d'avril à juin 2027, afin de mettre mes compétences au service de projets concrets et contribuer à la valorisation des données pour faciliter la prise de décision.
+
 ---
 
 ## 👩‍💻 À propos de moi
