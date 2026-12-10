@@ -82,7 +82,7 @@ Plus précisément, les chercheurs cherchent à identifier les composés biochim
 - Nettoyage et préparation des données.
 - Analyse statistique des variables.
 - Visualisation des données.
-- Construction d'un modèle statistique simple.
+- Application des méthodes de réduction de dimension (ACP et AFC).
 - Interprétation des résultats obtenus.
 
 **Compétences mobilisées :** Analyse statistique, traitement des données, visualisation et modélisation.
