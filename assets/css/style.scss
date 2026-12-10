@@ -1,30 +1,19 @@
-
 ---
 ---
 
 @import "{{ site.theme }}";
 
-/* Espacement sous la photo de profil */
 header img {
   display: block;
-  margin: 0 auto 25px auto;
+  margin: 0 auto 30px auto;
 }
 
-/* Espacement de la description */
 header p {
   margin-top: 20px;
   margin-bottom: 30px;
   line-height: 1.7;
-  text-align: center;
 }
 
-/* Espacement des liens */
-header a {
-  display: inline-block;
-  margin-top: 12px;
-}
-
-/* Éviter le chevauchement */
 header {
   padding-bottom: 30px;
 }
